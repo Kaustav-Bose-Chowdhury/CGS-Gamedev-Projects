@@ -70,7 +70,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -84,7 +84,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 10
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -151,10 +151,10 @@ TextureImporter:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 12
-        height: 15
+        width: 62
+        height: 18
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -171,12 +171,12 @@ TextureImporter:
       name: Zombie_Small_Side_Second-Attack-Sheet11_1
       rect:
         serializedVersion: 2
-        x: 61
+        x: 62
         y: 0
-        width: 14
-        height: 15
+        width: 62
+        height: 18
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -193,12 +193,12 @@ TextureImporter:
       name: Zombie_Small_Side_Second-Attack-Sheet11_2
       rect:
         serializedVersion: 2
-        x: 131
-        y: 3
-        width: 23
-        height: 15
+        x: 124
+        y: 0
+        width: 62
+        height: 18
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -215,12 +215,12 @@ TextureImporter:
       name: Zombie_Small_Side_Second-Attack-Sheet11_3
       rect:
         serializedVersion: 2
-        x: 200
-        y: 7
-        width: 10
-        height: 9
+        x: 186
+        y: 0
+        width: 62
+        height: 18
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -237,12 +237,12 @@ TextureImporter:
       name: Zombie_Small_Side_Second-Attack-Sheet11_4
       rect:
         serializedVersion: 2
-        x: 211
+        x: 248
         y: 0
-        width: 16
-        height: 14
+        width: 62
+        height: 18
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -259,12 +259,12 @@ TextureImporter:
       name: Zombie_Small_Side_Second-Attack-Sheet11_5
       rect:
         serializedVersion: 2
-        x: 267
+        x: 310
         y: 0
-        width: 28
+        width: 62
         height: 18
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -281,12 +281,12 @@ TextureImporter:
       name: Zombie_Small_Side_Second-Attack-Sheet11_6
       rect:
         serializedVersion: 2
-        x: 346
+        x: 372
         y: 0
-        width: 17
-        height: 14
+        width: 62
+        height: 18
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -303,12 +303,12 @@ TextureImporter:
       name: Zombie_Small_Side_Second-Attack-Sheet11_7
       rect:
         serializedVersion: 2
-        x: 413
+        x: 434
         y: 0
-        width: 15
-        height: 15
+        width: 62
+        height: 18
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -325,12 +325,12 @@ TextureImporter:
       name: Zombie_Small_Side_Second-Attack-Sheet11_8
       rect:
         serializedVersion: 2
-        x: 479
+        x: 496
         y: 0
-        width: 16
-        height: 16
+        width: 62
+        height: 18
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -347,12 +347,12 @@ TextureImporter:
       name: Zombie_Small_Side_Second-Attack-Sheet11_9
       rect:
         serializedVersion: 2
-        x: 544
+        x: 558
         y: 0
-        width: 14
-        height: 16
+        width: 62
+        height: 18
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -369,12 +369,12 @@ TextureImporter:
       name: Zombie_Small_Side_Second-Attack-Sheet11_10
       rect:
         serializedVersion: 2
-        x: 607
+        x: 620
         y: 0
-        width: 13
-        height: 16
+        width: 62
+        height: 18
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -387,33 +387,11 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
-    - serializedVersion: 2
-      name: Zombie_Small_Side_Second-Attack-Sheet11_11
-      rect:
-        serializedVersion: 2
-        x: 670
-        y: 0
-        width: 12
-        height: 16
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: cf826ba4fda5585f0800000000000000
-      internalID: -755097447437031172
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
     outline: []
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 2735ccfe37e5c9249be30b32b275f6a8
     internalID: 0
     vertices: []
     indices: 
@@ -421,12 +399,13 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":62.0,"y":18.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       Zombie_Small_Side_Second-Attack-Sheet11_0: -1170320128642791361
       Zombie_Small_Side_Second-Attack-Sheet11_1: -5189483801279344626
       Zombie_Small_Side_Second-Attack-Sheet11_10: 5884911368707061021
-      Zombie_Small_Side_Second-Attack-Sheet11_11: -755097447437031172
       Zombie_Small_Side_Second-Attack-Sheet11_2: -677223612747972248
       Zombie_Small_Side_Second-Attack-Sheet11_3: -3174424088697861581
       Zombie_Small_Side_Second-Attack-Sheet11_4: -1176398270587343291
